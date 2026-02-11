@@ -1,4 +1,4 @@
-import { SessionData } from '../types/attendance';
+import { SessionData } from '@/types/attendance';
 
 export const MOCK_SESSION_DATA: SessionData = {
   trainerName: "Sarah Johnson",

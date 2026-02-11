@@ -1,26 +1,26 @@
-import { AttendanceRecord, SessionData } from '../types/attendance';
-import { toast } from 'sonner@2.0.3';
+import { AttendanceRecord, SessionData } from '@/types/attendance';
+import { toast } from 'sonner';
 
 export function formatDate(date: Date): string {
-  return date.toLocaleDateString('en-US', { 
-    weekday: 'short', 
-    month: 'short', 
+  return date.toLocaleDateString('en-US', {
+    weekday: 'short',
+    month: 'short',
     day: 'numeric',
     year: 'numeric'
   });
 }
 
 export function formatTime(date: Date): string {
-  return date.toLocaleTimeString('en-US', { 
-    hour: 'numeric', 
+  return date.toLocaleTimeString('en-US', {
+    hour: 'numeric',
     minute: '2-digit',
-    hour12: true 
+    hour12: true
   });
 }
 
 export function createAttendanceRecord(sessionData: SessionData): AttendanceRecord {
   const now = new Date();
-  
+
   return {
     id: Date.now().toString(),
     date: formatDate(now),
